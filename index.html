@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Constans Paysage — Créateur de vos jardins | Paysagiste à Vacquiers (31)</title>
+<meta name="description" content="Constans Paysage, paysagiste en Haute-Garonne depuis 2014. Création de jardins personnalisés, allées, aménagements bois, plantations, arrosage intégré, terrassement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --vert-fonce: #2d4a2b;
+    --vert-moyen: #4a6b3a;
+    --vert-clair: #8ba571;
+    --creme: #f5f1e8;
+    --beige: #e8dfc9;
+    --sable: #c9b896;
+    --terre: #5a4a3a;
+    --blanc: #ffffff;
+    --noir: #1a1a1a;
+    --gris: #6b6b6b;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    color: var(--noir);
+    background: var(--blanc);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--vert-fonce);
+  }
+
+  a { color: inherit; text-decoration: none; transition: all 0.3s ease; }
+
+  img { max-width: 100%; display: block; }
+
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  /* ====== HEADER ====== */
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(45, 74, 43, 0.1);
+    transition: all 0.4s ease;
+  }
+
+  .nav-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: var(--vert-fonce);
+    letter-spacing: 0.5px;
+  }
+  .logo span { color: var(--vert-clair); font-style: italic; font-weight: 300; }
+
+  nav ul {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+  }
+  nav a {
+    font-size: 0.9rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--noir);
+    position: relative;
+  }
+  nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--vert-fonce);
+    transition: width 0.3s ease;
+  }
+  nav a:hover::after { width: 100%; }
+
+  .cta-phone {
+    background: var(--vert-fonce);
+    color: var(--creme) !important;
+    padding: 0.7rem 1.4rem;
+    border-radius: 2px;
+    letter-spacing: 1px;
+  }
+  .cta-phone:hover { background: var(--vert-moyen); }
+  .cta-phone::after { display: none; }
+
+  .burger { display: none; }
+
+  /* ====== HERO ====== */
+  .hero {
+    height: 100vh;
+    min-height: 700px;
+    background: linear-gradient(rgba(26, 26, 26, 0.35), rgba(26, 26, 26, 0.55)),
+                url('https://constanspaysage.com/wp-content/uploads/2018/10/photo-couverture.jpg?w=1800') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--blanc);
+    text-align: center;
+    position: relative;
+  }
+
+  .hero-content {
+    max-width: 900px;
+    padding: 0 2rem;
+    opacity: 0;
+    animation: fadeUp 1.2s ease forwards;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-tagline {
+    font-size: 0.85rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    color: var(--beige);
+  }
+
+  .hero h1 {
+    font-size: clamp(3rem, 7vw, 6rem);
+    color: var(--blanc);
+    font-weight: 300;
+    margin-bottom: 2rem;
+    font-style: italic;
+  }
+
+  .hero p {
+    font-size: 1.15rem;
+    font-weight: 300;
+    max-width: 600px;
+    margin: 0 auto 3rem;
+    opacity: 0.95;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background: transparent;
+    color: var(--blanc);
+    border: 1px solid var(--blanc);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.4s ease;
+  }
+  .btn:hover {
+    background: var(--blanc);
+    color: var(--vert-fonce);
+  }
+
+  .btn-primary {
+    background: var(--vert-fonce);
+    border-color: var(--vert-fonce);
+  }
+  .btn-primary:hover {
+    background: var(--vert-moyen);
+    border-color: var(--vert-moyen);
+    color: var(--blanc);
+  }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--blanc);
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    opacity: 0.8;
+  }
+  .scroll-hint::after {
+    content: '';
+    display: block;
+    width: 1px;
+    height: 40px;
+    background: var(--blanc);
+    margin: 10px auto 0;
+    animation: scrollDown 2s ease-in-out infinite;
+  }
+  @keyframes scrollDown {
+    0%, 100% { transform: scaleY(0.5); transform-origin: top; }
+    50% { transform: scaleY(1); }
+  }
+
+  /* ====== SECTIONS ====== */
+  section { padding: 7rem 0; }
+
+  .section-label {
+    font-size: 0.8rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--vert-moyen);
+    margin-bottom: 1rem;
+    display: block;
+  }
+
+  .section-title {
+    font-size: clamp(2.5rem, 4.5vw, 3.8rem);
+    margin-bottom: 2rem;
+    font-weight: 400;
+  }
+
+  .section-title em {
+    color: var(--vert-clair);
+    font-weight: 300;
+  }
+
+  /* ====== INTRO ====== */
+  .intro {
+    background: var(--creme);
+    text-align: center;
+  }
+  .intro .container { max-width: 900px; }
+  .intro p {
+    font-size: 1.15rem;
+    color: var(--gris);
+    margin-top: 1.5rem;
+  }
+  .intro-sep {
+    width: 50px;
+    height: 1px;
+    background: var(--vert-moyen);
+    margin: 3rem auto 0;
+  }
+
+  /* ====== SERVICES ====== */
+  .services {
+    background: var(--blanc);
+  }
+
+  .services-header {
+    text-align: center;
+    margin-bottom: 5rem;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .service-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    aspect-ratio: 3/4;
+  }
+
+  .service-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+  }
+  .service-card:hover img { transform: scale(1.08); }
+
+  .service-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(45, 74, 43, 0.85) 0%, rgba(45, 74, 43, 0.1) 60%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 2.5rem;
+    color: var(--blanc);
+  }
+  .service-overlay h3 {
+    color: var(--blanc);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  .service-overlay p {
+    font-size: 0.95rem;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+    margin-top: 0.5rem;
+  }
+  .service-card:hover .service-overlay p {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ====== REALISATIONS ====== */
+  .realisations {
+    background: var(--creme);
+  }
+
+  .real-header {
+    text-align: center;
+    margin-bottom: 5rem;
+  }
+
+  .real-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .real-item {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4/3;
+    cursor: pointer;
+  }
+  .real-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.6s ease;
+  }
+  .real-item:hover img { transform: scale(1.05); filter: brightness(0.6); }
+  .real-caption {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--blanc);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-style: italic;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    text-align: center;
+    padding: 1rem;
+  }
+  .real-item:hover .real-caption { opacity: 1; }
+
+  .real-more {
+    text-align: center;
+    margin-top: 4rem;
+  }
+  .btn-dark {
+    color: var(--vert-fonce);
+    border-color: var(--vert-fonce);
+  }
+  .btn-dark:hover {
+    background: var(--vert-fonce);
+    color: var(--blanc);
+  }
+
+  /* ====== ABOUT ====== */
+  .about {
+    background: var(--vert-fonce);
+    color: var(--creme);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 300px;
+    height: 300px;
+    background: url('https://constanspaysage.com/wp-content/uploads/2015/03/amc3a9nagement-bois.jpg?w=1800') center/cover;
+    opacity: 0.08;
+    border-radius: 50%;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .about h2 {
+    color: var(--blanc);
+    font-size: clamp(2.5rem, 4.5vw, 3.8rem);
+  }
+  .about .section-label { color: var(--vert-clair); }
+
+  .about p {
+    color: var(--beige);
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+  }
+
+  .team {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .team-member {
+    padding: 2rem;
+    border: 1px solid rgba(245, 241, 232, 0.2);
+    background: rgba(255, 255, 255, 0.03);
+  }
+  .team-member h4 {
+    color: var(--blanc);
+    font-size: 1.6rem;
+    margin-bottom: 0.3rem;
+  }
+  .team-member .role {
+    color: var(--vert-clair);
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+  .team-member p {
+    margin-bottom: 0;
+    font-size: 0.95rem;
+  }
+
+  /* ====== ZONE ====== */
+  .zone {
+    background: var(--creme);
+    text-align: center;
+  }
+  .zone .container { max-width: 1000px; }
+
+  .zone-cities {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 3rem;
+  }
+  .zone-cities span {
+    padding: 0.7rem 1.5rem;
+    border: 1px solid var(--sable);
+    color: var(--terre);
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    background: var(--blanc);
+    transition: all 0.3s ease;
+  }
+  .zone-cities span:hover {
+    background: var(--vert-fonce);
+    color: var(--blanc);
+    border-color: var(--vert-fonce);
+  }
+
+  /* ====== CONTACT ====== */
+  .contact {
+    background: var(--blanc);
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+  }
+
+  .contact-info h2 {
+    margin-bottom: 2rem;
+  }
+
+  .contact-info p {
+    color: var(--gris);
+    margin-bottom: 3rem;
+    font-size: 1.05rem;
+  }
+
+  .contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+  }
+  .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--beige);
+  }
+  .contact-item .icon {
+    width: 42px;
+    height: 42px;
+    background: var(--creme);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--vert-fonce);
+    flex-shrink: 0;
+    font-size: 1.2rem;
+  }
+  .contact-item .label {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gris);
+    margin-bottom: 0.3rem;
+  }
+  .contact-item .value {
+    font-size: 1.05rem;
+    color: var(--noir);
+    font-weight: 400;
+  }
+  .contact-item a.value:hover { color: var(--vert-fonce); }
+
+  /* Form */
+  form {
+    background: var(--creme);
+    padding: 3rem;
+  }
+  .form-row {
+    margin-bottom: 1.5rem;
+  }
+  form label {
+    display: block;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--terre);
+    margin-bottom: 0.6rem;
+  }
+  form input, form textarea, form select {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--sable);
+    background: var(--blanc);
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--noir);
+    transition: border-color 0.3s;
+  }
+  form input:focus, form textarea:focus, form select:focus {
+    outline: none;
+    border-color: var(--vert-fonce);
+  }
+  form textarea { resize: vertical; min-height: 140px; }
+
+  form button {
+    width: 100%;
+    padding: 1.1rem;
+    background: var(--vert-fonce);
+    color: var(--blanc);
+    border: none;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-family: inherit;
+  }
+  form button:hover { background: var(--vert-moyen); }
+
+  /* ====== FOOTER ====== */
+  footer {
+    background: var(--noir);
+    color: var(--beige);
+    padding: 4rem 0 2rem;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+  }
+  footer h4 {
+    color: var(--blanc);
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: 1px;
+  }
+  footer .logo { color: var(--blanc); margin-bottom: 1rem; }
+  footer p, footer a { color: var(--beige); font-size: 0.9rem; }
+  footer ul { list-style: none; }
+  footer ul li { margin-bottom: 0.6rem; }
+  footer a:hover { color: var(--vert-clair); }
+
+  .social-links {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 1rem;
+  }
+  .social-links a {
+    width: 38px;
+    height: 38px;
+    border: 1px solid var(--beige);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+  }
+  .social-links a:hover {
+    background: var(--vert-clair);
+    border-color: var(--vert-clair);
+    color: var(--noir);
+  }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(245, 241, 232, 0.15);
+    padding-top: 2rem;
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--gris);
+  }
+
+  /* ====== RESPONSIVE ====== */
+  @media (max-width: 968px) {
+    section { padding: 5rem 0; }
+    .services-grid, .real-grid { grid-template-columns: repeat(2, 1fr); }
+    .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+
+    nav ul {
+      position: fixed;
+      top: 70px;
+      right: -100%;
+      flex-direction: column;
+      background: var(--blanc);
+      width: 80%;
+      height: calc(100vh - 70px);
+      padding: 3rem 2rem;
+      transition: right 0.4s ease;
+      box-shadow: -5px 0 30px rgba(0,0,0,0.1);
+    }
+    nav ul.active { right: 0; }
+    .burger {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 0.5rem;
+    }
+    .burger span {
+      width: 26px;
+      height: 2px;
+      background: var(--vert-fonce);
+      transition: all 0.3s;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .services-grid, .real-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    form { padding: 2rem 1.5rem; }
+    .hero { min-height: 600px; }
+  }
+
+  /* ====== SCROLL ANIMATIONS ====== */
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="nav-wrap">
+    <a href="#" class="logo">Constans <span>Paysage</span></a>
+    <button class="burger" aria-label="Menu" onclick="document.querySelector('nav ul').classList.toggle('active')">
+      <span></span><span></span><span></span>
+    </button>
+    <nav>
+      <ul>
+        <li><a href="#intro">Accueil</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="tel:0642178786" class="cta-phone">06 42 17 87 86</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-tagline">Paysagiste en Haute-Garonne · Depuis 2014</div>
+    <h1>Créateur de vos jardins</h1>
+    <p>Des espaces extérieurs sur mesure, pensés pour durer. De la conception à la réalisation, nous imaginons le jardin qui vous ressemble.</p>
+    <div>
+      <a href="#contact" class="btn btn-primary">Demander un devis</a>
+      <a href="#realisations" class="btn" style="margin-left: 1rem;">Voir nos réalisations</a>
+    </div>
+  </div>
+  <div class="scroll-hint">Découvrir</div>
+</section>
+
+<!-- INTRO -->
+<section class="intro" id="intro">
+  <div class="container reveal">
+    <span class="section-label">Notre approche</span>
+    <h2 class="section-title">Le jardin, <em>un art de vivre</em></h2>
+    <p>Depuis 2014, Constans Paysage imagine et construit des jardins personnalisés et durables en Haute-Garonne. Chaque projet est pensé comme un dialogue entre le lieu, ses usages et les envies de ceux qui l'habitent — pour créer des espaces extérieurs qui vivent, évoluent et s'épanouissent au fil des saisons.</p>
+    <div class="intro-sep"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="services-header reveal">
+      <span class="section-label">Nos savoir-faire</span>
+      <h2 class="section-title">De plus <em>près</em></h2>
+    </div>
+    <div class="services-grid reveal">
+      <div class="service-card">
+        <img src="https://constanspaysage.com/wp-content/uploads/2015/03/dc3a9tail-bordure-pavc3a9-et-gradine1-e1428665504590.jpg?w=800" alt="Allées drainantes">
+        <div class="service-overlay">
+          <h3>Allées</h3>
+          <p>Allées drainantes, bordures pavées, cheminements minéraux intégrés à votre jardin.</p>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="https://constanspaysage.com/wp-content/uploads/2015/03/garde-corps1-e1428665521205.jpg?w=800" alt="Aménagements bois">
+        <div class="service-overlay">
+          <h3>Aménagements bois</h3>
+          <p>Terrasses, clôtures, garde-corps — des réalisations bois sur mesure, durables et élégantes.</p>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="https://constanspaysage.com/wp-content/uploads/2015/03/dscf03171-e1428665539154.jpg?w=800" alt="Autour du végétal">
+        <div class="service-overlay">
+          <h3>Autour du végétal</h3>
+          <p>Plantation de massifs, gazons, arrosage intégré et mise en valeur de la biodiversité locale.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REALISATIONS -->
+<section class="realisations" id="realisations">
+  <div class="container">
+    <div class="real-header reveal">
+      <span class="section-label">Vos jardins</span>
+      <h2 class="section-title">Quelques <em>réalisations</em></h2>
+    </div>
+    <div class="real-grid reveal">
+      <div class="real-item">
+        <img src="https://constanspaysage.com/wp-content/uploads/2018/10/photo-couverture.jpg?w=1200" alt="Rythmes & Séquences">
+        <div class="real-caption">Rythmes & Séquences</div>
+      </div>
+      <div class="real-item">
+        <img src="https://constanspaysage.com/wp-content/uploads/2017/07/photo-couverture.jpg?w=1200" alt="Minéral Végétal">
+        <div class="real-caption">Minéral Végétal</div>
+      </div>
+      <div class="real-item">
+        <img src="https://constanspaysage.com/wp-content/uploads/2017/06/1-photo-couverture.jpg?w=1200" alt="Écrin Lumineux">
+        <div class="real-caption">Écrin Lumineux</div>
+      </div>
+      <div class="real-item">
+        <img src="https://constanspaysage.com/wp-content/uploads/2017/04/photo-couverture-fsc.jpg?w=1200" alt="Fenêtre sur Cour">
+        <div class="real-caption">Fenêtre sur Cour</div>
+      </div>
+      <div class="real-item">
+        <img src="https://constanspaysage.com/wp-content/uploads/2016/05/photo-couverture.jpg?w=1200" alt="Jeux sur Chemin">
+        <div class="real-caption">Jeux sur Chemin</div>
+      </div>
+      <div class="real-item">
+        <img src="https://constanspaysage.com/wp-content/uploads/2015/04/le-jardin-dans-son-ensemble1.jpg?w=1200" alt="Jardin à la Campagne">
+        <div class="real-caption">Jardin à la Campagne</div>
+      </div>
+      <div class="real-item">
+        <img src="https://constanspaysage.com/wp-content/uploads/2015/04/photo-couverture1.jpg?w=1200" alt="Pixels Fleuris">
+        <div class="real-caption">Pixels Fleuris</div>
+      </div>
+      <div class="real-item">
+        <img src="https://constanspaysage.com/wp-content/uploads/2015/04/photo-couverture.jpg?w=1200" alt="Jeux de Niveaux">
+        <div class="real-caption">Jeux de Niveaux</div>
+      </div>
+      <div class="real-item">
+        <img src="https://constanspaysage.com/wp-content/uploads/2015/03/jardin-de-traverses.jpg?w=1200" alt="Jardin de Traverses">
+        <div class="real-caption">Jardin de Traverses</div>
+      </div>
+    </div>
+    <div class="real-more reveal">
+      <a href="#contact" class="btn btn-dark">Parlons de votre projet</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal">
+        <span class="section-label">Qui sommes-nous</span>
+        <h2 class="section-title">Deux regards, <em>un jardin</em></h2>
+        <p>Constans Paysage, c'est la rencontre d'un paysagiste de terrain et d'une paysagiste conceptrice. Cette complémentarité nous permet d'accompagner votre projet de la première esquisse jusqu'à la dernière plantation.</p>
+        <p>Basés à Vacquiers, au nord de Toulouse, nous intervenons sur toute la Haute-Garonne pour créer des jardins qui traduisent votre manière d'habiter l'extérieur.</p>
+      </div>
+      <div class="team reveal">
+        <div class="team-member">
+          <h4>Sébastien Constans</h4>
+          <div class="role">Paysagiste · Gérant</div>
+          <p>Titulaire d'un BTS Aménagement Paysager. Sébastien dirige les chantiers de la création à la finition, avec l'exigence du travail bien fait.</p>
+        </div>
+        <div class="team-member">
+          <h4>Mylène Gaillard</h4>
+          <div class="role">Paysagiste conceptrice DPLG</div>
+          <p>Diplômée de l'École d'Architecture de Bordeaux. Mylène imagine les plans, dessine les volumes et compose les ambiances végétales de chaque projet.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ZONE -->
+<section class="zone">
+  <div class="container reveal">
+    <span class="section-label">Zone d'intervention</span>
+    <h2 class="section-title">Nous intervenons <em>près de chez vous</em></h2>
+    <p style="color: var(--gris); max-width: 700px; margin: 1rem auto 0;">Installés à Vacquiers (31340), nous intervenons sur toute la Haute-Garonne, principalement dans un rayon de 30 km autour de notre atelier.</p>
+    <div class="zone-cities">
+      <span>Vacquiers</span>
+      <span>Bouloc</span>
+      <span>Castelnau-d'Estretefonds</span>
+      <span>Villariès</span>
+      <span>Villeneuve-lès-Bouloc</span>
+      <span>Fronton</span>
+      <span>Gargas</span>
+      <span>Villaudric</span>
+      <span>Cépet</span>
+      <span>Labastide-Saint-Sernin</span>
+      <span>Montjoire</span>
+      <span>Villemur-sur-Tarn</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <span class="section-label">Nous contacter</span>
+        <h2 class="section-title">Parlons de <em>votre projet</em></h2>
+        <p>Une idée de jardin, un chantier à prévoir, une simple question ? Nous étudions chaque demande avec attention et vous répondons sous 48 h.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="icon">✆</div>
+            <div>
+              <div class="label">Téléphone</div>
+              <a href="tel:0642178786" class="value">06 42 17 87 86</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">@</div>
+            <div>
+              <div class="label">Email</div>
+              <a href="mailto:constans.paysage@hotmail.fr" class="value">constans.paysage@hotmail.fr</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">◉</div>
+            <div>
+              <div class="label">Adresse</div>
+              <div class="value">240 impasse Timbal<br>31340 Vacquiers</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="reveal" onsubmit="event.preventDefault(); alert('Formulaire de démonstration — à connecter à votre solution d\'envoi de mail.');">
+        <div class="form-row">
+          <label for="name">Nom complet</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="form-row">
+          <label for="phone">Téléphone</label>
+          <input type="tel" id="phone">
+        </div>
+        <div class="form-row">
+          <label for="project">Type de projet</label>
+          <select id="project">
+            <option>Création de jardin</option>
+            <option>Allée / terrasse</option>
+            <option>Aménagement bois</option>
+            <option>Plantations</option>
+            <option>Arrosage intégré</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="message">Votre message</label>
+          <textarea id="message" required></textarea>
+        </div>
+        <button type="submit">Envoyer ma demande</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#" class="logo">Constans <span style="color: var(--vert-clair);">Paysage</span></a>
+        <p style="margin-top: 1rem;">Créateur de jardins personnalisés et durables en Haute-Garonne depuis 2014.</p>
+        <div class="social-links">
+          <a href="https://facebook.com/constanspaysage/" target="_blank" aria-label="Facebook">f</a>
+          <a href="https://pinterest.fr/constanspaysage/" target="_blank" aria-label="Pinterest">P</a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Allées</a></li>
+          <li><a href="#services">Aménagements bois</a></li>
+          <li><a href="#services">Végétal</a></li>
+          <li><a href="#services">Terrassement</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#intro">Accueil</a></li>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>240 impasse Timbal</li>
+          <li>31340 Vacquiers</li>
+          <li><a href="tel:0642178786">06 42 17 87 86</a></li>
+          <li><a href="mailto:constans.paysage@hotmail.fr">constans.paysage@hotmail.fr</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Constans Paysage · EURL · Tous droits réservés · Mentions légales
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Header on scroll
+  window.addEventListener('scroll', () => {
+    const h = document.querySelector('header');
+    if (window.scrollY > 50) {
+      h.style.padding = '0.3rem 0';
+      h.style.boxShadow = '0 2px 20px rgba(0,0,0,0.05)';
+    } else {
+      h.style.padding = '0';
+      h.style.boxShadow = 'none';
+    }
+  });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Close mobile nav on link click
+  document.querySelectorAll('nav ul a').forEach(a =>
+    a.addEventListener('click', () => document.querySelector('nav ul').classList.remove('active'))
+  );
+</script>
+
+</body>
+</html>
